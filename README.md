@@ -1,4 +1,4 @@
-# Sanmao Notify (三毛通知)
+# Sanmao Notify (三猫通知)
 
 [![npm version](https://img.shields.io/npm/v/sanmao-notify.svg)](https://www.npmjs.com/package/sanmao-notify)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
