@@ -1,0 +1,63 @@
+{
+  "name": "sanmao-notify",
+  "version": "1.0.0",
+  "description": "桌面通知工具 —— 为 Claude Code、OpenAI Codex 和 Google Gemini CLI 提供跨平台桌面通知",
+  "main": "lib/notify.js",
+  "bin": {
+    "sm": "./bin/sm.js",
+    "smp": "./bin/smp.js",
+    "sanmao-notify": "./bin/sanmao-notify.js"
+  },
+  "scripts": {
+    "test": "node test/basic.test.js",
+    "postinstall": "node scripts/postinstall.js",
+    "preuninstall": "node scripts/preuninstall.js"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "desktop-notification",
+    "sanmao-notify",
+    "chinese",
+    "中文通知",
+    "桌面通知",
+    "AI",
+    "coding-assistant",
+    "cross-platform",
+    "notify-send",
+    "toast-notification",
+    "hook"
+  ],
+  "author": "sanmao-notify contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arronfan23/sanmao-notify"
+  },
+  "homepage": "https://github.com/arronfan23/sanmao-notify#readme",
+  "bugs": {
+    "url": "https://github.com/arronfan23/sanmao-notify/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "files": [
+    "bin/",
+    "lib/",
+    "scripts/",
+    "sounds/",
+    "LICENSE",
+    "README.md"
+  ],
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "shelljs": "^0.8.5"
+  }
+}
